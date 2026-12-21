@@ -1,9 +1,10 @@
-import React from 'react'
-
 const News = () => {
   return (
-    <div className='container'>News : Shaxriyor</div>
-  )
-}
+    <>
+      <div className="container">News : Shaxriyor</div>
+      <h2>Shahriyor copies!</h2>
+    </>
+  );
+};
 
-export default News
+export default News;
